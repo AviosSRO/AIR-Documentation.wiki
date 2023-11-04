@@ -1,5 +1,5 @@
-## Přihlášení
+### Přihlášení
 
-## Vlastní profil
+### Vlastní profil
 
-## Novinková stránka
+### Novinková stránka
