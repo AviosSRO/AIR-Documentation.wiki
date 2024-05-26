@@ -1,0 +1,1 @@
+Záložka `Documentation` je dostupná v rozbalovací nabídce v pravém rohu navigační lišty aplikace.
